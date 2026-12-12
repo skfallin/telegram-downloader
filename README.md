@@ -1,71 +1,71 @@
 <a id="readme-top"></a>
 
 <!-- PROJECT SHIELDS -->
-[![Contributori][contributors-shield]][contributors-url]
-[![Fork][forks-shield]][forks-url]
-[![Stelle][stars-shield]][stars-url]
-[![Issue][issues-shield]][issues-url]
-[![Licenza MIT][license-shield]][license-url]
+[![Contributors][contributors-shield]][contributors-url]
+[![Forks][forks-shield]][forks-url]
+[![Stargazers][stars-shield]][stars-url]
+[![Issues][issues-shield]][issues-url]
+[![MIT License][license-shield]][license-url]
 
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
   <a href="https://github.com/skfallin/telegram-downloader">
-    <img src="assets/logo.png" alt="Logo di Telegram Downloader" width="80" height="80">
+    <img src="assets/logo.png" alt="Telegram Downloader Logo" width="80" height="80">
   </a>
 
   <h3 align="center">Telegram Downloader</h3>
 
   <p align="center">
-    Scarica tutti i file di un gruppo o canale Telegram di cui fai parte, usando il tuo account.
+    Download all files from a Telegram group or channel you belong to, using your own account.
     <br />
-    <a href="https://github.com/skfallin/telegram-downloader/releases/latest"><strong>Scarica l'ultima versione »</strong></a>
+    <a href="https://github.com/skfallin/telegram-downloader/releases/latest"><strong>Download the latest release »</strong></a>
     <br />
     <br />
-    <a href="https://github.com/skfallin/telegram-downloader/issues/new?labels=bug">Segnala un bug</a>
+    <a href="https://github.com/skfallin/telegram-downloader/issues/new?labels=bug">Report Bug</a>
     &middot;
-    <a href="https://github.com/skfallin/telegram-downloader/issues/new?labels=enhancement">Richiedi una funzione</a>
+    <a href="https://github.com/skfallin/telegram-downloader/issues/new?labels=enhancement">Request Feature</a>
   </p>
 </div>
 
 <!-- TABLE OF CONTENTS -->
 <details>
-  <summary>Indice</summary>
+  <summary>Table of Contents</summary>
   <ol>
     <li>
-      <a href="#il-progetto">Il progetto</a>
+      <a href="#about-the-project">About The Project</a>
       <ul>
-        <li><a href="#tecnologie-usate">Tecnologie usate</a></li>
+        <li><a href="#built-with">Built With</a></li>
       </ul>
     </li>
     <li>
-      <a href="#per-iniziare">Per iniziare</a>
+      <a href="#getting-started">Getting Started</a>
       <ul>
-        <li><a href="#prerequisiti">Prerequisiti</a></li>
-        <li><a href="#installazione">Installazione</a></li>
+        <li><a href="#prerequisites">Prerequisites</a></li>
+        <li><a href="#installation">Installation</a></li>
       </ul>
     </li>
-    <li><a href="#utilizzo">Utilizzo</a></li>
-    <li><a href="#tabella-di-marcia">Tabella di marcia</a></li>
-    <li><a href="#come-contribuire">Come contribuire</a></li>
-    <li><a href="#licenza">Licenza</a></li>
-    <li><a href="#contatti">Contatti</a></li>
-    <li><a href="#ringraziamenti">Ringraziamenti</a></li>
+    <li><a href="#usage">Usage</a></li>
+    <li><a href="#roadmap">Roadmap</a></li>
+    <li><a href="#contributing">Contributing</a></li>
+    <li><a href="#license">License</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#acknowledgments">Acknowledgments</a></li>
   </ol>
 </details>
 
 <!-- ABOUT THE PROJECT -->
-## Il progetto
+## About The Project
 
-[![Scelta dei file di un gruppo][product-screenshot]](https://github.com/skfallin/telegram-downloader)
+[![Selecting files from a group][product-screenshot]](https://github.com/skfallin/telegram-downloader)
 
-Telegram Downloader permette di salvare in locale tutti gli allegati di un gruppo o di un canale Telegram a cui hai accesso. La repository include due strumenti che condividono lo stesso obiettivo: un'applicazione desktop scritta in Rust (`gui/`), distribuita come eseguibile pronto all'uso per Windows, macOS e Linux, e uno script Python da riga di comando (`download.py`) per chi preferisce lavorare dal terminale.
+Telegram Downloader lets you save locally all attachments from a Telegram group or channel you have access to. The repository includes two tools that share the same goal: a desktop application written in Rust (`gui/`), distributed as a ready-to-use executable for Windows, macOS, and Linux, and a Python command-line script (`download.py`) for those who prefer working from the terminal.
 
-L'app desktop non richiede Python né comandi da shell. L'accesso avviene con QR code oppure con numero di telefono e codice di conferma, inclusa la verifica in due passaggi; credenziali e sessione rimangono sempre sul tuo computer. Una volta scelto un gruppo, puoi filtrare i file per categoria (foto, video, audio, documenti) o per nome, selezionare ciò che ti serve e avviare lo scaricamento. I file già salvati sul disco vengono saltati automaticamente, mentre le pause imposte da Telegram (`FLOOD_WAIT`) vengono gestite in autonomia fino alla ripresa.
+The desktop app does not require Python or shell commands. You can sign in with a QR code or with a phone number and confirmation code, including two-step verification; credentials and session data always stay on your computer. Once you choose a group, you can filter files by category (photos, videos, audio, documents) or by name, select what you need, and start downloading. Files already saved on disk are skipped automatically, while pauses enforced by Telegram (`FLOOD_WAIT`) are handled automatically until resuming.
 
-<p align="right">(<a href="#readme-top">torna su</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-### Tecnologie usate
+### Built With
 
 * [![Rust][Rust-badge]][Rust-url]
 * [![Rune][Rune-badge]][Rune-url]
@@ -74,178 +74,178 @@ L'app desktop non richiede Python né comandi da shell. L'accesso avviene con QR
 * [![Python][Python-badge]][Python-url]
 * [![Telethon][Telethon-badge]][Telethon-url]
 
-<p align="right">(<a href="#readme-top">torna su</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- GETTING STARTED -->
-## Per iniziare
+## Getting Started
 
-Puoi usare i pacchetti precompilati dell'app desktop, compilare l'applicazione dai sorgenti oppure eseguire lo script Python da terminale.
+You can use the prebuilt desktop app packages, build the application from source, or run the Python script from the terminal.
 
-### Prerequisiti
+### Prerequisites
 
-In tutti i casi servono le credenziali API del tuo account Telegram (`api_id` e `api_hash`), che puoi generare dalla pagina [my.telegram.org/apps](https://my.telegram.org/apps) sotto «API development tools».
+In all cases you need your Telegram account API credentials (`api_id` and `api_hash`), which you can generate from [my.telegram.org/apps](https://my.telegram.org/apps) under "API development tools".
 
-Se scarichi l'eseguibile precompilato dell'app desktop non serve installare altro. Se invece vuoi compilare l'app dai sorgenti o usare lo script da terminale, verifica di avere:
+If you download the prebuilt desktop executable, nothing else needs to be installed. If instead you want to build the app from source or use the terminal script, make sure you have:
 
-* [Rust](https://rustup.rs) (edition 2024) per compilare l'app desktop in `gui/`. Su Linux servono anche le librerie di sviluppo richieste dall'interfaccia grafica:
+* [Rust](https://rustup.rs) (edition 2024) to build the desktop app in `gui/`. On Linux you also need the development libraries required by the GUI:
   ```sh
   sudo apt-get install -y pkg-config libdbus-1-dev libwayland-dev libxkbcommon-dev libgl1-mesa-dev xorg-dev
   ```
-* Python 3 con `venv` e `pip` per eseguire `download.py`.
+* Python 3 with `venv` and `pip` to run `download.py`.
 
-### Installazione
+### Installation
 
-#### App desktop precompilata (Windows, macOS, Linux)
+#### Prebuilt Desktop App (Windows, macOS, Linux)
 
-Scarica il file per il tuo sistema dall'ultima versione pubblicata su [Releases](https://github.com/skfallin/telegram-downloader/releases/latest):
+Download the file for your operating system from the latest release on [Releases](https://github.com/skfallin/telegram-downloader/releases/latest):
 
-| Sistema | File | Come aprirla |
+| System | File | How to open |
 |---|---|---|
-| Windows | `telegram-downloader-windows-x64.exe` | Doppio clic. Se compare «Windows ha protetto il PC»: **Ulteriori informazioni → Esegui comunque**. |
-| macOS (Apple Silicon e Intel) | `telegram-downloader-macos.zip` | Estrai l'archivio e sposta **Telegram Downloader** in Applicazioni. La prima volta fai tasto destro → **Apri**, perché l'app non è firmata da Apple. |
+| Windows | `telegram-downloader-windows-x64.exe` | Double-click. If "Windows protected your PC" appears: **More info → Run anyway**. |
+| macOS (Apple Silicon and Intel) | `telegram-downloader-macos.zip` | Extract the archive and move **Telegram Downloader** into Applications. On first launch, right-click → **Open**, because the app is not signed by Apple. |
 | Linux | `telegram-downloader-linux-x64.tar.gz` | `tar -xzf telegram-downloader-linux-x64.tar.gz && ./telegram-downloader` |
 
-#### Compilare l'app desktop dai sorgenti
+#### Building the Desktop App from Source
 
-1. Clona la repository:
+1. Clone the repository:
    ```sh
    git clone https://github.com/skfallin/telegram-downloader.git
    ```
-2. Entra nella cartella `gui` e avvia l'app in modalità release:
+2. Enter the `gui` folder and run the app in release mode:
    ```sh
    cd telegram-downloader/gui
    cargo run --release
    ```
-3. Su macOS puoi anche eseguire `./install.sh` dentro `gui/` per compilare l'app e copiarla direttamente in `/Applications` come `Telegram Downloader.app`.
+3. On macOS you can also run `./install.sh` inside `gui/` to build the app and copy it directly into `/Applications` as `Telegram Downloader.app`.
 
-#### Script da terminale (Python)
+#### Terminal Script (Python)
 
-1. Clona la repository ed entra nella cartella del progetto:
+1. Clone the repository and enter the project folder:
    ```sh
    git clone https://github.com/skfallin/telegram-downloader.git
    cd telegram-downloader
    ```
-2. Crea un ambiente virtuale e installa la dipendenza (`telethon`):
+2. Create a virtual environment and install the dependency (`telethon`):
    ```sh
    python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
    ```
-3. Imposta le credenziali API nelle variabili d'ambiente:
+3. Set your API credentials in environment variables:
    ```sh
    export TG_API_ID=123456 TG_API_HASH=abcdef...
    ```
 
-<p align="right">(<a href="#readme-top">torna su</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- USAGE EXAMPLES -->
-## Utilizzo
+## Usage
 
-| Accesso con QR code | Scaricamento in corso |
+| QR code sign-in | Download in progress |
 |---|---|
-| ![Accesso con QR code](assets/screenshot-qr.png) | ![Scaricamento in corso](assets/screenshot-downloading.png) |
+| ![QR code sign-in](assets/screenshot-qr.png) | ![Download in progress](assets/screenshot-downloading.png) |
 
-### App desktop
+### Desktop App
 
-1. Inserisci `api_id` e `api_hash`, poi accedi con il QR code (dal telefono: Impostazioni → Dispositivi → Collega dispositivo desktop) oppure con numero di telefono e codice. Se hai attiva la verifica in due passaggi, inserisci la relativa password.
-2. Scegli un gruppo o un canale nella colonna di sinistra: l'app legge i messaggi e mostra i file man mano che li trova.
-3. Filtra per tipo o per nome, spunta i file che vuoi salvare (oppure usa «Seleziona tutti»), scegli la cartella di destinazione e premi **Scarica**.
+1. Enter `api_id` and `api_hash`, then sign in with the QR code (on your phone: Settings → Devices → Link Desktop Device) or with your phone number and code. If you have two-step verification enabled, enter your password.
+2. Choose a group or channel in the left column: the app reads the messages and lists files as it finds them.
+3. Filter by type or name, check the files you want to save (or use "Seleziona tutti" / Select all), pick the destination folder, and click **"Scarica"** (Download).
 
-I file vengono salvati in `<cartella>/<nome gruppo>/`. Se ripeti l'operazione sullo stesso gruppo, gli elementi già presenti vengono saltati; se Telegram chiede di rallentare (`FLOOD_WAIT`), l'app attende e riprende da sola. Credenziali e sessione sono memorizzate nella cartella `.telegram-downloader` dentro la tua home: per uscire dall'account basta eliminarla. Non condividere questa cartella con nessuno, perché consente l'accesso al tuo account Telegram.
+Files are saved under `<folder>/<group name>/`. If you repeat the operation on the same group, items already present are skipped; if Telegram asks to slow down (`FLOOD_WAIT`), the app waits and resumes automatically. Credentials and session data are stored in the `.telegram-downloader` folder inside your home directory: to sign out, simply delete it. Do not share this folder with anyone, as it grants access to your Telegram account.
 
-Per generare un'immagine di esempio dell'interfaccia senza aprire la finestra puoi usare il flag `--snap` (l'elenco delle scene è visibile con `--list-scenes`):
+To generate a sample screenshot of the interface without opening the window, you can use the `--snap` flag (the list of scenes is available with `--list-scenes`):
 
 ```sh
-telegram-downloader --snap schermata.png --scene files
+telegram-downloader --snap screenshot.png --scene files
 ```
 
-### Script da terminale (Python)
+### Terminal Script (Python)
 
-Elenca i tuoi gruppi e canali con il rispettivo ID numerico:
+List your groups and channels along with their numeric IDs:
 
 ```sh
 python download.py --list
 ```
 
-Al primo avvio lo script chiede numero di telefono e codice Telegram, poi salva la sessione in `session.session` nella cartella corrente. Non condividere quel file, perché dà accesso al tuo account.
+On the first run, the script asks for your phone number and Telegram code, then saves the session to `session.session` in the current directory. Do not share that file, as it grants access to your account.
 
-Avvia lo scaricamento indicando l'ID del gruppo (oppure `@username` o un link `t.me/...`) e la cartella di destinazione:
+Start the download by specifying the group ID (or `@username` or a `t.me/...` link) and the destination folder:
 
 ```sh
 python download.py -1001234567890 downloads
 ```
 
-I file vengono salvati in `downloads/` con nome `<id messaggio>_<nome>`. Durante il trasferimento viene usata l'estensione temporanea `.part`, così eventuali interruzioni non lasciano file incompleti; rilanciando lo stesso comando, i file già scaricati vengono saltati.
+Files are saved in `downloads/` as `<message id>_<name>`. During transfer, a temporary `.part` extension is used so interruptions do not leave incomplete files behind; rerunning the same command skips files that have already been downloaded.
 
-### Pubblicazione di una release
+### Publishing a Release
 
-Per creare una nuova versione dell'app desktop basta pubblicare un tag semantico:
+To create a new release of the desktop app, push a semantic version tag:
 
 ```sh
 git tag vX.Y.Z && git push --tags
 ```
 
-L'automazione in `.github/workflows/release.yml` compila i binari per Windows, macOS (binario universale Apple Silicon + Intel) e Linux e pubblica la release su GitHub.
+The workflow in `.github/workflows/release.yml` builds binaries for Windows, macOS (universal Apple Silicon + Intel binary), and Linux, and publishes the release on GitHub.
 
-<p align="right">(<a href="#readme-top">torna su</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- ROADMAP -->
-## Tabella di marcia
+## Roadmap
 
-- [x] App desktop multipiattaforma in Rust (Windows, macOS, Linux)
-- [x] Accesso tramite QR code, numero + codice e verifica in due passaggi
-- [x] Filtri per tipo di media e nome file, ripresa automatica e gestione `FLOOD_WAIT`
-- [x] Script Python da riga di comando (`download.py`)
-- [x] Compilazione e rilascio automatico tramite GitHub Actions
+- [x] Cross-platform desktop app in Rust (Windows, macOS, Linux)
+- [x] Sign-in via QR code, phone number + code, and two-step verification
+- [x] Filters by media type and file name, automatic resume, and `FLOOD_WAIT` handling
+- [x] Python command-line script (`download.py`)
+- [x] Automated builds and releases via GitHub Actions
 
-Consulta le [issue aperte](https://github.com/skfallin/telegram-downloader/issues) per le funzioni proposte e i problemi noti.
+See the [open issues](https://github.com/skfallin/telegram-downloader/issues) for proposed features and known issues.
 
-<p align="right">(<a href="#readme-top">torna su</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- CONTRIBUTING -->
-## Come contribuire
+## Contributing
 
-Segnalazioni di bug, proposte di miglioramenti e pull request sono sempre benvenute. Se hai un'idea, apri una issue con l'etichetta `enhancement` oppure prepara direttamente una modifica seguendo questi passaggi:
+Bug reports, improvement proposals, and pull requests are always welcome. If you have an idea, open an issue with the `enhancement` label or prepare a change directly by following these steps:
 
-1. Fai il fork del progetto
-2. Crea un branch per la modifica (`git checkout -b feature/nuova-funzione`)
-3. Esegui il commit (`git commit -m 'Aggiungi nuova funzione'`)
-4. Carica il branch (`git push origin feature/nuova-funzione`)
-5. Apri una pull request
+1. Fork the project
+2. Create a branch for your change (`git checkout -b feature/new-feature`)
+3. Commit your changes (`git commit -m 'Add new feature'`)
+4. Push the branch (`git push origin feature/new-feature`)
+5. Open a pull request
 
-<p align="right">(<a href="#readme-top">torna su</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-### Contributori principali
+### Top contributors
 
 <a href="https://github.com/skfallin/telegram-downloader/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=skfallin/telegram-downloader" alt="Contributori di Telegram Downloader" />
+  <img src="https://contrib.rocks/image?repo=skfallin/telegram-downloader" alt="Telegram Downloader Contributors" />
 </a>
 
 <!-- LICENSE -->
-## Licenza
+## License
 
-Distribuito con licenza MIT. Consulta il file [`LICENSE`](LICENSE) per il testo completo.
+Distributed under the MIT License. See [`LICENSE`](LICENSE) for the full text.
 
-Questo progetto non è un prodotto ufficiale di Telegram. Scarica solo contenuti che hai il diritto di salvare.
+This project is not an official Telegram product. Only download content that you have the right to save.
 
-<p align="right">(<a href="#readme-top">torna su</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- CONTACT -->
-## Contatti
+## Contact
 
 * GitHub: [skfallin](https://github.com/skfallin)
-* Sito personale: [torinz.it](https://torinz.it)
-* Link al progetto: [https://github.com/skfallin/telegram-downloader](https://github.com/skfallin/telegram-downloader)
+* Personal website: [torinz.it](https://torinz.it)
+* Project link: [https://github.com/skfallin/telegram-downloader](https://github.com/skfallin/telegram-downloader)
 
-<p align="right">(<a href="#readme-top">torna su</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- ACKNOWLEDGMENTS -->
-## Ringraziamenti
+## Acknowledgments
 
-* [Rune](https://github.com/anomalyco/rune) per l'interfaccia grafica, nello stile «poster» di [Spotseek](https://github.com/lopezlav/spotseek)
-* [grammers](https://codeberg.org/Lonami/grammers) per l'implementazione del protocollo Telegram nell'app desktop
-* [Telethon](https://github.com/LonamiWebs/Telethon) per il client Telegram usato nello script Python
-* Caratteri [Anton](gui/assets/Anton-LICENSE.txt) e [IBM Plex Mono](gui/assets/IBMPlexMono-LICENSE.txt), distribuiti sotto licenza SIL Open Font
+* [Rune](https://github.com/anomalyco/rune) for the GUI, in the "poster" style of [Spotseek](https://github.com/lopezlav/spotseek)
+* [grammers](https://codeberg.org/Lonami/grammers) for the Telegram protocol implementation in the desktop app
+* [Telethon](https://github.com/LonamiWebs/Telethon) for the Telegram client used in the Python script
+* [Anton](gui/assets/Anton-LICENSE.txt) and [IBM Plex Mono](gui/assets/IBMPlexMono-LICENSE.txt) fonts, distributed under the SIL Open Font License
 
-<p align="right">(<a href="#readme-top">torna su</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- MARKDOWN LINKS & IMAGES -->
 [contributors-shield]: https://img.shields.io/github/contributors/skfallin/telegram-downloader.svg?style=for-the-badge
